@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Warehouse shortage and stock app</title>
+<meta name="claude:search" content="A proof-of-concept warehouse picking and inventory app for a roofing supply yard, run on made-up data in place of the Agility ERP. The crew sees which orders are ready, waiting or short, pulls lines from a chosen rack or yard spot with stock dropping as they go, moves and counts items, receives deliveries and checks each line before loading. The office sees material to chase and counts to correct. Blue and white with a bright yellow-green action button.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Warehouse">
+<meta name="theme-color" content="#1546b8">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<header>
+  <div class="top">
+    <p id="mode" role="status">Connecting</p>
+    <label for="who">Working as <select id="who"></select></label>
+  </div>
+  <nav aria-label="Main" id="nav"></nav>
+</header>
+<div id="install" hidden><p id="how" aria-live="polite">Keep this app on your phone's home screen.</p><button type="button" class="go" id="add">Install app</button><button type="button" id="no">Not now</button></div>
+<main id="main"><p class="pad">Loading orders and stock.</p></main>
+<dialog id="dlg" aria-labelledby="dlgh"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="agility.js"></script>
+<script src="log.js"></script>
+<script src="model.js"></script>
+<script src="app.js"></script>
+<script src="install.js"></script>
+</body>
+</html>

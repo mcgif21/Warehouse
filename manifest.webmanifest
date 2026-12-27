@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Warehouse stock demo",
+  "short_name": "Warehouse",
+  "description": "Proof of concept on made-up data: see shortages before picking, pull stock and track where it is kept.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1546b8",
+  "theme_color": "#1546b8",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
