@@ -1,0 +1,12 @@
+{
+"locations":[
+{"id":"gaf","name":"GAF Section"},
+{"id":"cage","name":"Cage"},
+{"id":"cr1","name":"Commercial Rack 1"},
+{"id":"cr2","name":"Commercial Rack 2"},
+{"id":"front","name":"Outside: Front"},
+{"id":"lot","name":"Outside: Lot"},
+{"id":"back","name":"Back Corner"}
+],
+"people":["Andre","Priya","Sam","Office"]
+}

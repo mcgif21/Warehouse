@@ -1,0 +1,18 @@
+[
+{"no":"SO-48201","customer":"Hartline Roofing","day":0,"time":"08:30","how":"Delivery","lines":[["HDZ-CHR",66],["SAR-CHR",4],["STR-PRO",6],["UND-FBR",4],["DRP-WHT",22],["NAL-125",4]]},
+{"no":"SO-48203","customer":"Cedar Ridge Exteriors","day":0,"time":"09:00","how":"Pickup","lines":[["HDZ-WWD",45],["SAR-WWD",3],["UND-WWH",2],["NAL-125",3],["BOT-3IN",2]]},
+{"no":"SO-48204","customer":"Bluewater Builders","day":0,"time":"09:30","how":"Delivery","lines":[["HDZ-PWG",54],["SAR-PWG",3],["STR-PRO",5],["DRP-WHT",18],["VNT-RDG",10]],"changes":[{"id":"chg-1","text":"Seal-A-Ridge ridge cap, Pewter Gray: 2 is now 3"}]},
+{"no":"SO-48206","customer":"Summit Commercial","day":0,"time":"10:00","how":"Delivery","lines":[["TPO-60W",5],["ISO-2IN",64],["SCR-ISO",2],["TPO-ADH",3]]},
+{"no":"SO-48207","customer":"Ortega & Sons","day":0,"time":"10:30","how":"Delivery","lines":[["HDZ-BKW",48],["SAR-BKW",4],["UND-FBR",4],["DRP-BRN",20],["NAL-125",3]]},
+{"no":"SO-48209","customer":"Kestrel Homes","day":0,"time":"11:00","how":"Delivery","lines":[["HDZ-CHR",72],["SAR-CHR",5],["UND-WWH",3],["BOT-3IN",3]]},
+{"no":"SO-48210","customer":"Pine Street Roofing","day":0,"time":"11:30","how":"Pickup","lines":[["HDZ-WWD",60],["SAR-WWD",4],["STR-PRO",6],["SEA-BLK",6]]},
+{"no":"SO-48212","customer":"Lakeside Repair","day":0,"time":"12:00","how":"Pickup","lines":[["SEA-BLK",12],["FLS-STP",2],["BOT-3IN",2],["NAL-125",1]]},
+{"no":"SO-48213","customer":"Hartline Roofing","day":0,"time":"13:00","how":"Delivery","lines":[["HDZ-PWG",60],["SAR-PWG",4],["VNT-RDG",8]]},
+{"no":"SO-48215","customer":"Grantham Flat Roofs","day":0,"time":"13:30","how":"Delivery","lines":[["TPO-60W",4],["ISO-2IN",20],["TPO-ADH",1]]},
+{"no":"SO-48216","customer":"Cedar Ridge Exteriors","day":0,"time":"14:00","how":"Delivery","lines":[["HDZ-HTG",30],["STR-PRO",3]]},
+{"no":"SO-48218","customer":"Marlow Contracting","day":0,"time":"14:30","how":"Delivery","lines":[["HDZ-BKW",42],["SAR-BKW",3],["DRP-BRN",16]]},
+{"no":"SO-48219","customer":"Northfield Restoration","day":0,"time":"15:00","how":"Delivery","lines":[["PLY-716",40],["HDZ-WWD",54],["UND-FBR",6],["NAL-CAP",2]],"changes":[{"id":"chg-2","text":"OSB sheathing, 7/16 in: 30 is now 40"}]},
+{"no":"SO-48221","customer":"Bluewater Builders","day":0,"time":"15:30","how":"Delivery","lines":[["HDZ-CHR",60],["SAR-CHR",3],["STR-PRO",5]]},
+{"no":"SO-48230","customer":"Kestrel Homes","day":1,"time":"08:30","how":"Delivery","lines":[["HDZ-CHR",30],["SAR-CHR",2],["UND-FBR",3]]},
+{"no":"SO-48231","customer":"Ortega & Sons","day":1,"time":"10:00","how":"Pickup","lines":[["HDZ-WWD",36],["SAR-WWD",3],["DRP-WHT",20]]}
+]
